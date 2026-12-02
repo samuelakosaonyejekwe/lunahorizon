@@ -154,8 +154,13 @@ LICENSE, SECURITY.md MIT license; security notes and how to report a problem
 
 ## License
 
-Copyright 2026 Samuel Akosa Onyejekwe. Licensed under the [Apache License 2.0](LICENSE).
+Copyright (c) 2026 Samuel Akosa Onyejekwe. All rights reserved.
 
-You may use and adapt this project, but you must keep the [NOTICE](NOTICE) file and credit the author: **"Based on LunaHorizon by Samuel Akosa Onyejekwe"**, with a link to this repository.
+Licensed under the [Common Public Attribution License 1.0 (CPAL-1.0)](LICENSE). You may use, study and adapt this project, but:
+
+- **Credit is required in your app or website.** Anything built with this code, including a site that only runs it on a server, must prominently show **"Based on LunaHorizon by Samuel Akosa Onyejekwe"**, the copyright notice and a link to https://github.com/samuelakosaonyejekwe/lunahorizon in its user interface (see [NOTICE](NOTICE)).
+- **Changes must stay open.** If you share or deploy a modified version, you must publish the source of your changes to these files under CPAL-1.0.
+
+The version submitted to the NASA Space Apps Challenge 2026 is tagged [`space-apps-2026-submission`](https://github.com/samuelakosaonyejekwe/lunahorizon/tree/space-apps-2026-submission).
 
 NASA data products (LOLA, ephemerides) are public domain; the bundled fflate library keeps its MIT licence.
