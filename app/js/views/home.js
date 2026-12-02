@@ -53,7 +53,7 @@ export function mount(root) {
   const off = offlineBanner();                                       // one banner at a time: offline saving once install is done or dismissed
   root.append(
     tip.el,
-    installBannerHidden() ? off.el : null,
+    ...(installBannerHidden() ? [off.el] : []),                     // append() would print a null as the text "null"
     hero,
     h('div', { style: { height: '22px' } }),
     h('div.features', FEATURES.map(([href, t, p, ic]) => h('a.card.feature', { href }, h('div.ic', { html: `<svg viewBox="0 0 24 24">${ic}</svg>` }), h('h2', t), h('p', p)))),
