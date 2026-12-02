@@ -154,4 +154,8 @@ LICENSE, SECURITY.md MIT license; security notes and how to report a problem
 
 ## License
 
-Code: MIT, see [LICENSE](LICENSE). NASA data products (LOLA, ephemerides) are public domain; fflate is MIT.
+Copyright 2026 Samuel Akosa Onyejekwe. Licensed under the [Apache License 2.0](LICENSE).
+
+You may use and adapt this project, but you must keep the [NOTICE](NOTICE) file and credit the author: **"Based on LunaHorizon by Samuel Akosa Onyejekwe"**, with a link to this repository.
+
+NASA data products (LOLA, ephemerides) are public domain; the bundled fflate library keeps its MIT licence.
